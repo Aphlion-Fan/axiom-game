@@ -1,0 +1,29 @@
+{
+  "name": "axiom-game",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "vite",
+    "build": "vite build --base=./"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aphlion-Fan/axiom-game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Aphlion-Fan/axiom-game/issues"
+  },
+  "homepage": "https://github.com/Aphlion-Fan/axiom-game#readme",
+  "dependencies": {
+    "lucide": "^1.91.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "prettier": "^3.10.2",
+    "vite": "^8.4.2"
+  }
+}
